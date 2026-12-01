@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T02:44:45Z",
-  "lastAttempt": "2026-11-30T02:44:45Z",
+  "lastUpdated": "2026-12-01T09:57:29Z",
+  "lastAttempt": "2026-12-01T09:57:29Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 284
+      "items": 282
     },
     {
       "id": "mcp",
@@ -17,12 +17,12 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 4
+      "items": 6
     },
     {
       "id": "microsoft",
       "status": "ok",
-      "items": 9
+      "items": 10
     },
     {
       "id": "nvidia",
@@ -32,10 +32,85 @@
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 68
+      "items": 69
     }
   ],
   "items": [
+    {
+      "id": "b2114778b12deba6",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "date": "2026-11-30",
+      "discoveredAt": "2026-12-01T09:57:29.762141Z",
+      "category": "Models",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "98cb673ea2bed28d",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "date": "2026-11-30",
+      "discoveredAt": "2026-12-01T09:57:29.762141Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "62adb345fb247edf",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "date": "2026-11-30",
+      "discoveredAt": "2026-12-01T09:57:29.762141Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "233ed8dc08e9d227",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "date": "2026-11-30",
+      "discoveredAt": "2026-12-01T09:57:29.762141Z",
+      "category": "Models",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Microsoft Research",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
+      "articleUrl": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "20a40d1f26de66c2",
+      "title": "What this year’s Black Friday trends say about how people shop",
+      "date": "2026-11-30",
+      "discoveredAt": "2026-12-01T09:57:29.762141Z",
+      "category": "Research",
+      "summary": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
     {
       "id": "633171cff16bd784",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -2209,81 +2284,6 @@
       "articleUrl": "https://huggingface.co/blog/hf-torchneuron",
       "relatedTopicSlugs": [
         "foundations"
-      ]
-    },
-    {
-      "id": "226282fc0b3b3a10",
-      "title": "Accelerating Mamba-2 with High-Performance Forward Pass Kernels in NVIDIA CUDA Tile",
-      "date": "2026-10-19",
-      "discoveredAt": "2026-10-20T00:24:27.411326Z",
-      "category": "Models",
-      "summary": "NVIDIA CUDA Tile (cuTile) is a Python-based DSL and parallel programming model for NVIDIA GPUs that automatically leverages…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/accelerating-mamba-2-with-high-performance-forward-pass-kernels-in-nvidia-cuda-tile",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "ae9836f28b55e0c2",
-      "title": "How Itaú is building generative AI for its entire customer base",
-      "date": "2026-10-16",
-      "discoveredAt": "2026-10-16T23:38:53.579519Z",
-      "category": "AI Strategy",
-      "summary": "With ia.i, a conversational interface, and the IARA governance platform, Itaú is applying its AI First strategy to…",
-      "whyItMatters": "Useful context when reviewing AI adoption and governance; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/itau-generative-ai",
-      "relatedTopicSlugs": [
-        "production"
-      ]
-    },
-    {
-      "id": "89d55e3977bbdc73",
-      "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
-      "date": "2026-10-16",
-      "discoveredAt": "2026-10-16T23:38:53.579519Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/reflection-beam",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "9dd8f133cc93ae57",
-      "title": "Scale Agentic Coding Workflows with Meta’s Muse Spark Open on NVIDIA GB300 NVL72",
-      "date": "2026-10-15",
-      "discoveredAt": "2026-10-15T23:42:19.944288Z",
-      "category": "Coding",
-      "summary": "Meta launches Muse Spark Open, a coding-optimized 816B mixture-of-experts (MoE) model with 42B active parameters and a 1M…",
-      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72",
-      "relatedTopicSlugs": [
-        "tools-actions"
-      ]
-    },
-    {
-      "id": "739d2d1e9b8753d7",
-      "title": "Bringing the magic: Google breaks open a bottleneck in quantum computing",
-      "date": "2026-10-15",
-      "discoveredAt": "2026-10-15T23:42:19.944288Z",
-      "category": "Research",
-      "summary": "In a paper published in Science, Google has shown that Magic State Cultivation works on Google Quantum AI…",
-      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing",
-      "relatedTopicSlugs": [
-        "research"
       ]
     }
   ]
