@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-01T09:57:29Z",
-  "lastAttempt": "2026-12-01T09:57:29Z",
+  "lastUpdated": "2026-12-02T16:50:25Z",
+  "lastAttempt": "2026-12-02T16:50:25Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 282
+      "items": 281
     },
     {
       "id": "mcp",
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     {
       "id": "microsoft",
@@ -27,7 +27,7 @@
     {
       "id": "nvidia",
       "status": "ok",
-      "items": 44
+      "items": 42
     },
     {
       "id": "huggingface",
@@ -36,6 +36,66 @@
     }
   ],
   "items": [
+    {
+      "id": "a9fa64534799033c",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "date": "2026-12-02",
+      "discoveredAt": "2026-12-02T16:50:25.661598Z",
+      "category": "Coding",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new…",
+      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+      "relatedTopicSlugs": [
+        "tools-actions"
+      ]
+    },
+    {
+      "id": "651e68d7a6daad49",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "date": "2026-12-02",
+      "discoveredAt": "2026-12-02T16:50:25.661598Z",
+      "category": "Agents",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "f1e7790761122b9b",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "date": "2026-12-01",
+      "discoveredAt": "2026-12-02T16:50:25.661598Z",
+      "category": "Safety",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering…",
+      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "relatedTopicSlugs": [
+        "safety"
+      ]
+    },
+    {
+      "id": "d7ac3cb7e5999d8e",
+      "title": "4 artists debut works from our first Dataland residency",
+      "date": "2026-12-01",
+      "discoveredAt": "2026-12-02T16:50:25.661598Z",
+      "category": "Models",
+      "summary": "Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
     {
       "id": "b2114778b12deba6",
       "title": "We're rolling out a new model training control for Search Services History.",
@@ -2224,66 +2284,6 @@
       "articleUrl": "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime",
       "relatedTopicSlugs": [
         "safety"
-      ]
-    },
-    {
-      "id": "d08330b5b1d1d2e4",
-      "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
-      "date": "2026-10-20",
-      "discoveredAt": "2026-10-20T23:56:15.426942Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/anylanguagemodel-1-0",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "aff453099470f9da",
-      "title": "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model",
-      "date": "2026-10-20",
-      "discoveredAt": "2026-10-20T23:56:15.426942Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/ibm-research/altk-evolve-bc",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "883f752ffd7b48c4",
-      "title": "FairStress: A deeper evaluation of fairness in LLM decision-making",
-      "date": "2026-10-20",
-      "discoveredAt": "2026-10-20T23:56:15.426942Z",
-      "category": "Evaluation",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/allenai/fairstress",
-      "relatedTopicSlugs": [
-        "evaluation"
-      ]
-    },
-    {
-      "id": "32d85231fd7b1f08",
-      "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
-      "date": "2026-10-19",
-      "discoveredAt": "2026-10-20T00:24:27.411326Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/hf-torchneuron",
-      "relatedTopicSlugs": [
-        "foundations"
       ]
     }
   ]
