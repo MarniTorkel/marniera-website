@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-02T16:50:25Z",
-  "lastAttempt": "2026-12-02T16:50:25Z",
+  "lastUpdated": "2026-12-03T21:00:20Z",
+  "lastAttempt": "2026-12-03T21:00:20Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 281
+      "items": 279
     },
     {
       "id": "mcp",
@@ -27,15 +27,60 @@
     {
       "id": "nvidia",
       "status": "ok",
-      "items": 42
+      "items": 40
     },
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 69
+      "items": 70
     }
   ],
   "items": [
+    {
+      "id": "5d689679b6538fa6",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "date": "2026-12-03",
+      "discoveredAt": "2026-12-03T21:00:20.911448Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "5d6696dfe3ffb5b7",
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "date": "2026-12-03",
+      "discoveredAt": "2026-12-03T21:00:20.911448Z",
+      "category": "Models",
+      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "47086b5ff55d8693",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "date": "2026-12-03",
+      "discoveredAt": "2026-12-03T21:00:20.911448Z",
+      "category": "Coding",
+      "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for…",
+      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+      "relatedTopicSlugs": [
+        "tools-actions"
+      ]
+    },
     {
       "id": "a9fa64534799033c",
       "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
@@ -64,6 +109,36 @@
       "articleUrl": "https://huggingface.co/blog/allenai/molmoweb2",
       "relatedTopicSlugs": [
         "agents"
+      ]
+    },
+    {
+      "id": "5197e83994659a45",
+      "title": "The demand for frontier intelligence",
+      "date": "2026-12-02",
+      "discoveredAt": "2026-12-03T21:00:20.911448Z",
+      "category": "Models",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "3b3a415d90e2ed7f",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "date": "2026-12-02",
+      "discoveredAt": "2026-12-03T21:00:20.911448Z",
+      "category": "Models",
+      "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+      "relatedTopicSlugs": [
+        "foundations"
       ]
     },
     {
@@ -169,6 +244,21 @@
       "articleUrl": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026",
       "relatedTopicSlugs": [
         "research"
+      ]
+    },
+    {
+      "id": "63e594b70e48f7c5",
+      "title": "Evaluating agents entirely on the Hub",
+      "date": "2026-11-28",
+      "discoveredAt": "2026-12-03T21:00:20.911448Z",
+      "category": "Evaluation",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "relatedTopicSlugs": [
+        "evaluation"
       ]
     },
     {
@@ -2194,96 +2284,6 @@
       "articleUrl": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
       "relatedTopicSlugs": [
         "foundations"
-      ]
-    },
-    {
-      "id": "e6ce5a12e5b73c7f",
-      "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-      "date": "2026-10-21",
-      "discoveredAt": "2026-10-22T00:01:27.302134Z",
-      "category": "Safety",
-      "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-      "relatedTopicSlugs": [
-        "safety"
-      ]
-    },
-    {
-      "id": "91c5f0279d564ace",
-      "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
-      "date": "2026-10-21",
-      "discoveredAt": "2026-10-22T00:01:27.302134Z",
-      "category": "Safety",
-      "summary": "OpenAI outlines a blueprint for empowering cyber defenders with frontier AI, stronger safeguards, modernized cybersecurity, and more resilient…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/empowering-cyber-defenders",
-      "relatedTopicSlugs": [
-        "safety"
-      ]
-    },
-    {
-      "id": "91950d38b21a29b2",
-      "title": "Using thousands of AI agents to uncover new leads in biological data",
-      "date": "2026-10-21",
-      "discoveredAt": "2026-10-22T00:01:27.302134Z",
-      "category": "Agents",
-      "summary": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data…",
-      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
-      "relatedTopicSlugs": [
-        "agents"
-      ]
-    },
-    {
-      "id": "8e152648cc62c002",
-      "title": "OpenAI models are coming to Google Cloud",
-      "date": "2026-10-21",
-      "discoveredAt": "2026-10-22T00:01:27.302134Z",
-      "category": "Models",
-      "summary": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/openai-models-google-cloud",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "779e3ce843fc8823",
-      "title": "Developing an AI Factory Digital Twin with an Agent-Assisted Workflow",
-      "date": "2026-10-21",
-      "discoveredAt": "2026-10-22T00:01:27.302134Z",
-      "category": "Coding",
-      "summary": "Building an AI factory digital twin requires developers to bring site plans, equipment assets, and engineering requirements into…",
-      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/developing-an-ai-factory-digital-twin-with-an-agent-assisted-workflow",
-      "relatedTopicSlugs": [
-        "tools-actions"
-      ]
-    },
-    {
-      "id": "677bdc068ebbaa35",
-      "title": "Inside NVIDIA Sentry: Secure AI Agents at Runtime",
-      "date": "2026-10-21",
-      "discoveredAt": "2026-10-22T00:01:27.302134Z",
-      "category": "Safety",
-      "summary": "An AI agent can complete its assignment and still cross a security boundary. Recent incidents show that agents…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime",
-      "relatedTopicSlugs": [
-        "safety"
       ]
     }
   ]
