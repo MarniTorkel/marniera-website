@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T10:40:31Z",
-  "lastAttempt": "2026-12-04T10:40:31Z",
+  "lastUpdated": "2026-12-05T02:55:35Z",
+  "lastAttempt": "2026-12-05T02:55:35Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 279
+      "items": 278
     },
     {
       "id": "mcp",
@@ -27,15 +27,60 @@
     {
       "id": "nvidia",
       "status": "ok",
-      "items": 40
+      "items": 41
     },
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 69
+      "items": 70
     }
   ],
   "items": [
+    {
+      "id": "c19eeca43cd09639",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "date": "2026-12-04",
+      "discoveredAt": "2026-12-05T02:55:35.849927Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "a16d7ed3f4c63df1",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "date": "2026-12-04",
+      "discoveredAt": "2026-12-05T02:55:35.849927Z",
+      "category": "Models",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "0bc5d4bed73f7aab",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "date": "2026-12-04",
+      "discoveredAt": "2026-12-05T02:55:35.849927Z",
+      "category": "Models",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently.…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
     {
       "id": "d37b94c6106082f4",
       "title": "The latest AI news we announced in November 2026",
@@ -2239,51 +2284,6 @@
       "articleUrl": "https://openai.com/index/securing-our-frontier-model-training-environment",
       "relatedTopicSlugs": [
         "evaluation"
-      ]
-    },
-    {
-      "id": "00080b3d0a889990",
-      "title": "Does Your Model Run on AWS Trainium? Look It Up",
-      "date": "2026-10-23",
-      "discoveredAt": "2026-10-23T23:52:30.993844Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/torch-neuronx-model-support",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "5a5f502cb999a615",
-      "title": "Running Frontier-Class AI Models Across 8 NVIDIA DGX Spark Nodes",
-      "date": "2026-10-22",
-      "discoveredAt": "2026-10-23T00:00:11.854308Z",
-      "category": "Coding",
-      "summary": "AI developers aren’t just running a single model anymore—they’re orchestrating multiple models in parallel, chaining inference calls, and…",
-      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes",
-      "relatedTopicSlugs": [
-        "tools-actions"
-      ]
-    },
-    {
-      "id": "5453758f9b5266fa",
-      "title": "Flint-interactive: A language for creating interactive data visualizations",
-      "date": "2026-10-22",
-      "discoveredAt": "2026-10-23T00:00:11.854308Z",
-      "category": "Agents",
-      "summary": "Flint-interactive gives AI agents a language for creating interactive visualizations. Click a chart, filter data, highlight related content,…",
-      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
-      "sourceName": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
-      "articleUrl": "https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations",
-      "relatedTopicSlugs": [
-        "agents"
       ]
     }
   ]
