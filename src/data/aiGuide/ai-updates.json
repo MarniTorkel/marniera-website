@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-07T02:35:57Z",
-  "lastAttempt": "2026-12-07T02:35:57Z",
+  "lastUpdated": "2026-12-08T07:08:12Z",
+  "lastAttempt": "2026-12-08T07:08:12Z",
   "status": "ok",
   "sourceStatus": [
     {
@@ -36,6 +36,21 @@
     }
   ],
   "items": [
+    {
+      "id": "8d1ef2464783e984",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "date": "2026-12-07",
+      "discoveredAt": "2026-12-08T07:08:12.419398Z",
+      "category": "Evaluation",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "relatedTopicSlugs": [
+        "evaluation"
+      ]
+    },
     {
       "id": "c19eeca43cd09639",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -2269,21 +2284,6 @@
       "articleUrl": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
       "relatedTopicSlugs": [
         "safety"
-      ]
-    },
-    {
-      "id": "3e591f104244679f",
-      "title": "Securing our frontier model training environment",
-      "date": "2026-10-23",
-      "discoveredAt": "2026-10-23T23:52:30.993844Z",
-      "category": "Evaluation",
-      "summary": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "relatedTopicSlugs": [
-        "evaluation"
       ]
     }
   ]
