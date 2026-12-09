@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T07:08:12Z",
-  "lastAttempt": "2026-12-08T07:08:12Z",
+  "lastUpdated": "2026-12-09T05:52:15Z",
+  "lastAttempt": "2026-12-09T05:52:15Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 278
+      "items": 279
     },
     {
       "id": "mcp",
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 4
+      "items": 7
     },
     {
       "id": "microsoft",
@@ -32,10 +32,100 @@
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 70
+      "items": 69
     }
   ],
   "items": [
+    {
+      "id": "ba3f0f419c9d1260",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "date": "2026-12-08",
+      "discoveredAt": "2026-12-09T05:52:15.538150Z",
+      "category": "Multimodal",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds.…",
+      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "relatedTopicSlugs": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "a141292b7370616b",
+      "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+      "date": "2026-12-08",
+      "discoveredAt": "2026-12-09T05:52:15.538150Z",
+      "category": "Safety",
+      "summary": "Scaling societal impact through AI Collaboratives for Accessibility, Food Security, Health, and Wildfires.",
+      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates",
+      "relatedTopicSlugs": [
+        "safety"
+      ]
+    },
+    {
+      "id": "31727ce264f6a995",
+      "title": "Create comics with Gemini Notebook.",
+      "date": "2026-12-08",
+      "discoveredAt": "2026-12-09T05:52:15.538150Z",
+      "category": "Models",
+      "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "22f312930990a7fc",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "date": "2026-12-08",
+      "discoveredAt": "2026-12-09T05:52:15.538150Z",
+      "category": "Multimodal",
+      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "relatedTopicSlugs": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "1e7feaa0680b6d94",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "date": "2026-12-08",
+      "discoveredAt": "2026-12-09T05:52:15.538150Z",
+      "category": "Models",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/millennium-expands-openai-access",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "0fcb4aff027afc9c",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "date": "2026-12-08",
+      "discoveredAt": "2026-12-09T05:52:15.538150Z",
+      "category": "Evaluation",
+      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to…",
+      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "relatedTopicSlugs": [
+        "evaluation"
+      ]
+    },
     {
       "id": "8d1ef2464783e984",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -2194,96 +2284,6 @@
       "articleUrl": "https://huggingface.co/blog/LiquidAI/lfm3",
       "relatedTopicSlugs": [
         "multimodal"
-      ]
-    },
-    {
-      "id": "132b68f37d535add",
-      "title": "8 examples of Gemini 4 Argon in action",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Models",
-      "summary": "From deep research to interactive design, here are eight examples of what Gemini 4 Argon, our most intelligent…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "bf8140e2f80c148d",
-      "title": "Working with academic communities to build scientific understanding",
-      "date": "2026-10-26",
-      "discoveredAt": "2026-10-27T00:30:16.652303Z",
-      "category": "Models",
-      "summary": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "5d31c9a8eef22c00",
-      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "date": "2026-10-26",
-      "discoveredAt": "2026-10-27T00:30:16.652303Z",
-      "category": "Safety",
-      "summary": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "relatedTopicSlugs": [
-        "safety"
-      ]
-    },
-    {
-      "id": "1760323b192b8e65",
-      "title": "How NVIDIA Mission Control 2.5 Brings Autonomous Recovery to Kubernetes",
-      "date": "2026-10-26",
-      "discoveredAt": "2026-10-27T00:30:16.652303Z",
-      "category": "Models",
-      "summary": "Training large-scale AI models on thousands of GPUs is a high-stakes operation where monitoring and automation must be…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/how-nvidia-mission-control-2-5-brings-autonomous-recovery-to-kubernetes",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "cb845892cce92da4",
-      "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
-      "date": "2026-10-23",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Models",
-      "summary": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/anima",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "965786d86a8ccb06",
-      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-      "date": "2026-10-23",
-      "discoveredAt": "2026-10-23T23:52:30.993844Z",
-      "category": "Safety",
-      "summary": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-      "relatedTopicSlugs": [
-        "safety"
       ]
     }
   ]
