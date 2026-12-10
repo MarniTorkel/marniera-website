@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-09T05:52:15Z",
-  "lastAttempt": "2026-12-09T05:52:15Z",
+  "lastUpdated": "2026-12-10T09:44:37Z",
+  "lastAttempt": "2026-12-10T09:44:37Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 279
+      "items": 280
     },
     {
       "id": "mcp",
       "status": "ok",
-      "items": 18
+      "items": 17
     },
     {
       "id": "google",
@@ -32,10 +32,115 @@
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 69
+      "items": 71
     }
   ],
   "items": [
+    {
+      "id": "e5ce1c4cc023c25d",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "Agents",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and…",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "d58dfa158e0ab5b2",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "Agents",
+      "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer…",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "cf3248f23accece0",
+      "title": "How much water and electricity does AI use?",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "Research",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings,…",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "b1d946411ecc434e",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "Evaluation",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/recall-eval",
+      "relatedTopicSlugs": [
+        "evaluation"
+      ]
+    },
+    {
+      "id": "744e0169fa2f5c5e",
+      "title": "Partnering with scientists and clinicians to advance cancer research",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "Research",
+      "summary": "How researchers and clinicians use Google’s AI tools to study tumor DNA, explore earlier detection, and tackle treatment…",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "6dd420746fcc9454",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "638d2f772297951f",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "date": "2026-12-09",
+      "discoveredAt": "2026-12-10T09:44:37.222806Z",
+      "category": "AI Strategy",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get…",
+      "whyItMatters": "Useful context when reviewing AI adoption and governance; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "relatedTopicSlugs": [
+        "production"
+      ]
+    },
     {
       "id": "ba3f0f419c9d1260",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -2179,111 +2284,6 @@
       "articleUrl": "https://openai.com/ads/customers/evernote",
       "relatedTopicSlugs": [
         "foundations"
-      ]
-    },
-    {
-      "id": "68e9ba23a1b0356a",
-      "title": "Ads in AI Mode expand to new markets.",
-      "date": "2026-10-28",
-      "discoveredAt": "2026-10-29T01:00:44.709200Z",
-      "category": "Models",
-      "summary": "Google is expanding AI Mode ads to 10 new countries, including Canada and India. See how these relevant…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "fdfe5ac6b2cb264c",
-      "title": "NVIDIA RTX Spark Powers Neural Rendering and AI Characters in Games",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Models",
-      "summary": "NVIDIA RTX Spark is a new Windows PC platform for AI development, creation, and gaming in slim laptops…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "fbbb2878742104dd",
-      "title": "3 Ways to Boost MoE Inference on NVIDIA DGX Spark",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Evaluation",
-      "summary": "Generating tokens faster starts with identifying what limits inference performance. In the batch-size-1 evaluation of Ling-3.0-flash from Inclusion…",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/3-ways-to-boost-moe-inference-on-nvidia-dgx-spark",
-      "relatedTopicSlugs": [
-        "evaluation"
-      ]
-    },
-    {
-      "id": "f9b1f7e0e8755751",
-      "title": "We’re announcing Genie 4, our new world model for real-time interactive simulation.",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Multimodal",
-      "summary": "Today, we’re announcing our research on Genie 4, our new world model that brings unprecedented realism and native…",
-      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4",
-      "relatedTopicSlugs": [
-        "multimodal"
-      ]
-    },
-    {
-      "id": "eac9535cc398b234",
-      "title": "Fine-Tuning NVIDIA Nemotron to Know Local Rules, Not Just Local Languages",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "AI Strategy",
-      "summary": "As AI adoption expands globally, people across languages and cultures are using it in more aspects of their…",
-      "whyItMatters": "Useful context when reviewing AI adoption and governance; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages",
-      "relatedTopicSlugs": [
-        "production"
-      ]
-    },
-    {
-      "id": "c9e8f3642c5a5c0f",
-      "title": "Retell uses OpenAI models to help power 100M monthly calls",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Evaluation",
-      "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate…",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/retell-ai",
-      "relatedTopicSlugs": [
-        "evaluation"
-      ]
-    },
-    {
-      "id": "c9211a9ac5d2775e",
-      "title": "Build specialized multimodal models with LFM3",
-      "date": "2026-10-27",
-      "discoveredAt": "2026-10-28T00:32:59.572725Z",
-      "category": "Multimodal",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "relatedTopicSlugs": [
-        "multimodal"
       ]
     }
   ]
