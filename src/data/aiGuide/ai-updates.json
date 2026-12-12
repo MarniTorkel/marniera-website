@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-11T10:55:34Z",
-  "lastAttempt": "2026-12-11T10:55:34Z",
+  "lastUpdated": "2026-12-12T11:12:03Z",
+  "lastAttempt": "2026-12-12T11:12:03Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 275
+      "items": 276
     },
     {
       "id": "mcp",
@@ -27,12 +27,12 @@
     {
       "id": "nvidia",
       "status": "ok",
-      "items": 42
+      "items": 43
     },
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 73
+      "items": 72
     }
   ],
   "items": [
@@ -47,6 +47,51 @@
       "sourceName": "Microsoft Research",
       "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
       "articleUrl": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "bf962eff26955125",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "date": "2026-12-11",
+      "discoveredAt": "2026-12-12T11:12:03.830646Z",
+      "category": "Agents",
+      "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit…",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "64412d6e1631515e",
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "discoveredAt": "2026-12-12T11:12:03.830646Z",
+      "category": "Models",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "08f45b892cdc4e97",
+      "title": "10 years of showing our work in health and AI",
+      "date": "2026-12-11",
+      "discoveredAt": "2026-12-12T11:12:03.830646Z",
+      "category": "Research",
+      "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has…",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
       "relatedTopicSlugs": [
         "research"
       ]
@@ -2237,51 +2282,6 @@
       "sourceName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog",
       "articleUrl": "https://huggingface.co/blog/announcing-project-protostar",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "bdbe600b6d77eef3",
-      "title": "Unlocking Tensor Core Performance for Machine Learning Interatomic Potentials",
-      "date": "2026-10-29",
-      "discoveredAt": "2026-10-30T01:05:54.015844Z",
-      "category": "Research",
-      "summary": "Atomistic simulations help researchers understand how molecules and materials behave, from chemical reactions and phase transitions to mechanical…",
-      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials",
-      "relatedTopicSlugs": [
-        "research"
-      ]
-    },
-    {
-      "id": "7bd9fc9bcad92302",
-      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-      "date": "2026-10-29",
-      "discoveredAt": "2026-10-30T01:05:54.015844Z",
-      "category": "Multimodal",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/anydecisionmodel",
-      "relatedTopicSlugs": [
-        "multimodal"
-      ]
-    },
-    {
-      "id": "6350c93a86bfd249",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "date": "2026-10-29",
-      "discoveredAt": "2026-10-30T01:05:54.015844Z",
-      "category": "Models",
-      "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency,…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/updated-model-spec",
       "relatedTopicSlugs": [
         "foundations"
       ]
