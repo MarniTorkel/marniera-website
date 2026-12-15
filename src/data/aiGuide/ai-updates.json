@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T09:32:17Z",
-  "lastAttempt": "2026-12-14T09:32:17Z",
+  "lastUpdated": "2026-12-15T15:27:04Z",
+  "lastAttempt": "2026-12-15T15:27:04Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 276
+      "items": 278
     },
     {
       "id": "mcp",
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 2
+      "items": 4
     },
     {
       "id": "microsoft",
@@ -32,10 +32,85 @@
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 72
+      "items": 73
     }
   ],
   "items": [
+    {
+      "id": "4d99d390fdf59dd7",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-15T15:27:04.566011Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "230d50892c4bbdc8",
+      "title": "How scientists really use AI, according to new data",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-15T15:27:04.566011Z",
+      "category": "Research",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer…",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "f63c25560dcb9e13",
+      "title": "Is insurance the answer?",
+      "date": "2026-12-14",
+      "discoveredAt": "2026-12-15T15:27:04.566011Z",
+      "category": "Agents",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier…",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/is-insurance-the-answer",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "7f420e24263c432c",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "date": "2026-12-14",
+      "discoveredAt": "2026-12-15T15:27:04.566011Z",
+      "category": "Research",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue…",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/preserving-human-understanding",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "7c0ac43ee32d9962",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "date": "2026-12-14",
+      "discoveredAt": "2026-12-15T15:27:04.566011Z",
+      "category": "Safety",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found…",
+      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
+      "sourceName": "Microsoft Research",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
+      "articleUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "relatedTopicSlugs": [
+        "safety"
+      ]
+    },
     {
       "id": "fb4014022c0d948f",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
@@ -2209,81 +2284,6 @@
       "articleUrl": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence",
       "relatedTopicSlugs": [
         "evaluation"
-      ]
-    },
-    {
-      "id": "471eebfd4acec0e2",
-      "title": "Build Specialized Agents on a Stack You Control with NVIDIA NemoClaw",
-      "date": "2026-10-30",
-      "discoveredAt": "2026-10-31T00:50:40.806107Z",
-      "category": "Coding",
-      "summary": "Building an autonomous agent requires a model, a harness, and domain-specific tools. To deploy an agent more securely,…",
-      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/build-specialized-agents-on-a-stack-you-control-with-nvidia-nemoclaw",
-      "relatedTopicSlugs": [
-        "tools-actions"
-      ]
-    },
-    {
-      "id": "199a7cb8e5e41dfb",
-      "title": "Run AI Models for Edge Application Development with Just a Few Commands",
-      "date": "2026-10-30",
-      "discoveredAt": "2026-10-31T00:50:40.806107Z",
-      "category": "Coding",
-      "summary": "AI is expanding beyond the data center as developers build a new generation of agents to act at…",
-      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands",
-      "relatedTopicSlugs": [
-        "tools-actions"
-      ]
-    },
-    {
-      "id": "f6091344b2401a42",
-      "title": "How we detect frontier model misalignment",
-      "date": "2026-10-29",
-      "discoveredAt": "2026-10-30T01:05:54.015844Z",
-      "category": "Agents",
-      "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before…",
-      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "relatedTopicSlugs": [
-        "agents"
-      ]
-    },
-    {
-      "id": "ecd132fdee5bb3a1",
-      "title": "Equipping healthcare professionals with practical AI skills",
-      "date": "2026-10-29",
-      "discoveredAt": "2026-10-30T01:05:54.015844Z",
-      "category": "Models",
-      "summary": "Built by clinicians at Google, the new Google AI for Healthcare Professionals Certificate helps healthcare professionals prioritize patients.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/innovation-and-ai/technology/health/google-ai-for-healthcare-professionals-certificate",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "d08d978bbfba5ef9",
-      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "date": "2026-10-29",
-      "discoveredAt": "2026-10-30T01:05:54.015844Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/announcing-project-protostar",
-      "relatedTopicSlugs": [
-        "foundations"
       ]
     }
   ]
