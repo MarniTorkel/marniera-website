@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T15:27:04Z",
-  "lastAttempt": "2026-12-15T15:27:04Z",
+  "lastUpdated": "2026-12-16T09:31:05Z",
+  "lastAttempt": "2026-12-16T09:31:05Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 278
+      "items": 275
     },
     {
       "id": "mcp",
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 4
+      "items": 6
     },
     {
       "id": "microsoft",
@@ -27,7 +27,7 @@
     {
       "id": "nvidia",
       "status": "ok",
-      "items": 43
+      "items": 44
     },
     {
       "id": "huggingface",
@@ -36,6 +36,51 @@
     }
   ],
   "items": [
+    {
+      "id": "dd727e261d8cdeff",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-16T09:31:05.659460Z",
+      "category": "Multimodal",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/phonon-small",
+      "relatedTopicSlugs": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "99db117182665b58",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-16T09:31:05.659460Z",
+      "category": "Models",
+      "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "85f598b973b2b041",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-16T09:31:05.659460Z",
+      "category": "Coding",
+      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility…",
+      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+      "relatedTopicSlugs": [
+        "tools-actions"
+      ]
+    },
     {
       "id": "4d99d390fdf59dd7",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -52,6 +97,21 @@
       ]
     },
     {
+      "id": "448bb5c9700961bb",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-16T09:31:05.659460Z",
+      "category": "Multimodal",
+      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "relatedTopicSlugs": [
+        "multimodal"
+      ]
+    },
+    {
       "id": "230d50892c4bbdc8",
       "title": "How scientists really use AI, according to new data",
       "date": "2026-12-15",
@@ -64,6 +124,36 @@
       "articleUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
       "relatedTopicSlugs": [
         "research"
+      ]
+    },
+    {
+      "id": "1e4bdb4af28c5498",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-16T09:31:05.659460Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "065b3ed274952f59",
+      "title": "Helping AI understand people in their own languages and cultures",
+      "date": "2026-12-15",
+      "discoveredAt": "2026-12-16T09:31:05.659460Z",
+      "category": "Evaluation",
+      "summary": "Google.org is providing $1 million to CultureSEEDS, a cohort developing AI evaluations grounded in different languages and cultures.",
+      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds",
+      "relatedTopicSlugs": [
+        "evaluation"
       ]
     },
     {
@@ -2194,96 +2284,6 @@
       "articleUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
       "relatedTopicSlugs": [
         "foundations"
-      ]
-    },
-    {
-      "id": "4594408c21adb767",
-      "title": "Support New AI Frameworks Faster Using NVIDIA Workload Map",
-      "date": "2026-11-02",
-      "discoveredAt": "2026-11-03T02:56:32.730341Z",
-      "category": "Models",
-      "summary": "NVIDIA DSX AI Factory Platform brings together technologies to help the ecosystem design, build, and operate more efficient…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "3ea4af6ff6332c2f",
-      "title": "Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One",
-      "date": "2026-11-02",
-      "discoveredAt": "2026-11-03T02:56:32.730341Z",
-      "category": "Models",
-      "summary": "Configuring and optimizing Kubernetes for new GPU hardware such as NVIDIA Vera Rubin is complex and error-prone. Drivers,…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "34a6d0eb0dceec3b",
-      "title": "LifeVal",
-      "date": "2026-11-02",
-      "discoveredAt": "2026-11-03T02:56:32.730341Z",
-      "category": "Evaluation",
-      "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing…",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/lifeval",
-      "relatedTopicSlugs": [
-        "evaluation"
-      ]
-    },
-    {
-      "id": "d96003a141be848c",
-      "title": "Build a Validated Kubernetes Runtime for NVIDIA Dynamo",
-      "date": "2026-10-30",
-      "discoveredAt": "2026-10-31T00:50:40.806107Z",
-      "category": "Models",
-      "summary": "Teams building AI applications need a repeatable path from a model configuration to a working inference endpoint. NVIDIA…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/build-a-validated-kubernetes-runtime-for-nvidia-dynamo",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "c012dbf18a079c7e",
-      "title": "The Official Ruby SDK for MCP Reaches Tier 1",
-      "date": "2026-10-30",
-      "discoveredAt": "2026-11-18T02:55:59.397647Z",
-      "category": "Protocols",
-      "summary": "The official Ruby SDK for Model Context Protocol is now a Tier 1 SDK, as defined in our…",
-      "whyItMatters": "Useful context when reviewing interoperability; check the original announcement for scope and limitations.",
-      "sourceName": "Model Context Protocol",
-      "sourceUrl": "https://blog.modelcontextprotocol.io/",
-      "articleUrl": "https://blog.modelcontextprotocol.io/posts/ruby-sdk-tier-1",
-      "relatedTopicSlugs": [
-        "protocols"
-      ]
-    },
-    {
-      "id": "8ab3e6c4c69f30d9",
-      "title": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
-      "date": "2026-10-30",
-      "discoveredAt": "2026-10-31T00:50:40.806107Z",
-      "category": "Evaluation",
-      "summary": "Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet…",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
-      "articleUrl": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence",
-      "relatedTopicSlugs": [
-        "evaluation"
       ]
     }
   ]
