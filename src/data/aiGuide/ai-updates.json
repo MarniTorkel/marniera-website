@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T01:47:49Z",
-  "lastAttempt": "2026-12-17T01:47:49Z",
+  "lastUpdated": "2026-12-18T00:41:17Z",
+  "lastAttempt": "2026-12-18T00:41:17Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 275
+      "items": 273
     },
     {
       "id": "mcp",
       "status": "ok",
-      "items": 17
+      "items": 18
     },
     {
       "id": "google",
       "status": "ok",
-      "items": 8
+      "items": 7
     },
     {
       "id": "microsoft",
@@ -27,15 +27,120 @@
     {
       "id": "nvidia",
       "status": "ok",
-      "items": 44
+      "items": 42
     },
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 73
+      "items": 75
     }
   ],
   "items": [
+    {
+      "id": "ba02154a322bffbd",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Evaluation",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "relatedTopicSlugs": [
+        "evaluation"
+      ]
+    },
+    {
+      "id": "82de8560fc726f87",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Research",
+      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "766680afb1954886",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Models",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "473f973f6d5b896c",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Agents",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "31730aad924bee6b",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Multimodal",
+      "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion…",
+      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/",
+      "articleUrl": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+      "relatedTopicSlugs": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "2b3dbf46b49c367c",
+      "title": "The Official Swift SDK for MCP Reaches Tier 1",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Protocols",
+      "summary": "The Swift SDK for MCP is now a Tier 1 SDK , as defined in our SDK tiering…",
+      "whyItMatters": "Useful context when reviewing interoperability; check the original announcement for scope and limitations.",
+      "sourceName": "Model Context Protocol",
+      "sourceUrl": "https://blog.modelcontextprotocol.io/",
+      "articleUrl": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1",
+      "relatedTopicSlugs": [
+        "protocols"
+      ]
+    },
+    {
+      "id": "174170fbb3837243",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "date": "2026-12-17",
+      "discoveredAt": "2026-12-18T00:41:17.843648Z",
+      "category": "Models",
+      "summary": "An official source announcement. Read the original for details.",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog",
+      "articleUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
     {
       "id": "fc5c18f1c23183b9",
       "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
@@ -2179,111 +2284,6 @@
       "articleUrl": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes",
       "relatedTopicSlugs": [
         "evaluation"
-      ]
-    },
-    {
-      "id": "7f85075b463f8a74",
-      "title": "NVIDIA CUDA 13.5 Brings NVIDIA Vera Rubin GA Support",
-      "date": "2026-11-04",
-      "discoveredAt": "2026-11-05T01:29:10.545377Z",
-      "category": "Models",
-      "summary": "As artificial intelligence and accelerated computing continue to push the boundaries of what's possible, the latest NVIDIA CUDA…",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "d2f3a92c576475ac",
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "date": "2026-11-03",
-      "discoveredAt": "2026-11-04T01:26:30.325376Z",
-      "category": "Safety",
-      "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/cisco-cyber",
-      "relatedTopicSlugs": [
-        "safety"
-      ]
-    },
-    {
-      "id": "d1af62893b975e88",
-      "title": "Advancing research and partnering with universities in Singapore",
-      "date": "2026-11-03",
-      "discoveredAt": "2026-11-04T01:26:30.325376Z",
-      "category": "Research",
-      "summary": "Google is investing in new research grants and capacity-building initiatives to advance AI for science and support the…",
-      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery",
-      "relatedTopicSlugs": [
-        "research"
-      ]
-    },
-    {
-      "id": "c426f5146f7d8c06",
-      "title": "AI in the learning era",
-      "date": "2026-11-03",
-      "discoveredAt": "2026-11-04T01:26:30.325376Z",
-      "category": "Models",
-      "summary": "Read announcements from Google’s 2026 AI in the Learning Era event.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/products-and-platforms/products/education/ai-learning-era-2026",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "bf4a44701f9995ab",
-      "title": "Palette: teaching a small model to build decks in your design language",
-      "date": "2026-11-03",
-      "discoveredAt": "2026-11-04T01:26:30.325376Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "8b58bec55667cec5",
-      "title": "StateBench: Testing how language models track state changes over long documents",
-      "date": "2026-11-03",
-      "discoveredAt": "2026-11-04T01:26:30.325376Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/allenai/statebench",
-      "relatedTopicSlugs": [
-        "foundations"
-      ]
-    },
-    {
-      "id": "74a870de65282129",
-      "title": "Learn the rules: The hacker mindset",
-      "date": "2026-11-03",
-      "discoveredAt": "2026-11-04T01:26:30.325376Z",
-      "category": "Safety",
-      "summary": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust,…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
-      "articleUrl": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset",
-      "relatedTopicSlugs": [
-        "safety"
       ]
     }
   ]
