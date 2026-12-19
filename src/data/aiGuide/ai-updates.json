@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T00:41:17Z",
-  "lastAttempt": "2026-12-18T00:41:17Z",
+  "lastUpdated": "2026-12-19T00:35:38Z",
+  "lastAttempt": "2026-12-19T00:35:38Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 273
+      "items": 272
     },
     {
       "id": "mcp",
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 7
+      "items": 9
     },
     {
       "id": "microsoft",
@@ -32,10 +32,85 @@
     {
       "id": "huggingface",
       "status": "ok",
-      "items": 75
+      "items": 37
     }
   ],
   "items": [
+    {
+      "id": "f442ee6ddccfceb1",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "date": "2026-12-18",
+      "discoveredAt": "2026-12-19T00:35:38.685055Z",
+      "category": "Agents",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often…",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "6784af5734fbe22c",
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-18",
+      "discoveredAt": "2026-12-19T00:35:38.685055Z",
+      "category": "Agents",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "5dd060e9d5654692",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "date": "2026-12-18",
+      "discoveredAt": "2026-12-19T00:35:38.685055Z",
+      "category": "Research",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "3900774b7abc9f39",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "date": "2026-12-18",
+      "discoveredAt": "2026-12-19T00:35:38.685055Z",
+      "category": "Agents",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "whyItMatters": "Useful context when reviewing agent workflows; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "relatedTopicSlugs": [
+        "agents"
+      ]
+    },
+    {
+      "id": "01e85366702c092c",
+      "title": "From better models to faster inference with Etched",
+      "date": "2026-12-18",
+      "discoveredAt": "2026-12-19T00:35:38.685055Z",
+      "category": "Models",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/faster-inference-with-etched",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
     {
       "id": "ba02154a322bffbd",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -2209,81 +2284,6 @@
       "articleUrl": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
       "relatedTopicSlugs": [
         "foundations"
-      ]
-    },
-    {
-      "id": "aefbd8e8a0bdbf1d",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "date": "2026-11-05",
-      "discoveredAt": "2026-11-06T01:35:44.994375Z",
-      "category": "AI Strategy",
-      "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and…",
-      "whyItMatters": "Useful context when reviewing AI adoption and governance; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "relatedTopicSlugs": [
-        "production"
-      ]
-    },
-    {
-      "id": "ac6198ff6205cd70",
-      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
-      "date": "2026-11-05",
-      "discoveredAt": "2026-11-06T01:35:44.994375Z",
-      "category": "Coding",
-      "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps…",
-      "whyItMatters": "Useful context when reviewing coding workflows; check the original announcement for scope and limitations.",
-      "sourceName": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/",
-      "articleUrl": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit",
-      "relatedTopicSlugs": [
-        "tools-actions"
-      ]
-    },
-    {
-      "id": "8bcab1321b03cbe1",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "date": "2026-11-05",
-      "discoveredAt": "2026-11-06T01:35:44.994375Z",
-      "category": "Research",
-      "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and…",
-      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/franklin-templeton",
-      "relatedTopicSlugs": [
-        "research"
-      ]
-    },
-    {
-      "id": "2b080b4281e3d5fd",
-      "title": "Generate longer AI videos with Omni 1.2 Flash in Google Vids at no cost.",
-      "date": "2026-11-05",
-      "discoveredAt": "2026-11-06T01:35:44.994375Z",
-      "category": "Multimodal",
-      "summary": "Create longer AI videos in Google Vids with the new Omni 1.2 Flash model. Generate 15-second clips and…",
-      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/",
-      "articleUrl": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids",
-      "relatedTopicSlugs": [
-        "multimodal"
-      ]
-    },
-    {
-      "id": "b5d8ef5465976f9e",
-      "title": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
-      "date": "2026-11-04",
-      "discoveredAt": "2026-11-05T01:29:10.545377Z",
-      "category": "Evaluation",
-      "summary": "Turn production evidence into prioritized issues and custom evaluations that help you improve prompts, tools, models, memory, skills,…",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes",
-      "relatedTopicSlugs": [
-        "evaluation"
       ]
     }
   ]
