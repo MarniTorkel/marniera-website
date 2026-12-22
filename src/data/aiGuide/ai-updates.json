@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-21T00:27:20Z",
-  "lastAttempt": "2026-12-21T00:27:20Z",
+  "lastUpdated": "2026-12-22T02:42:12Z",
+  "lastAttempt": "2026-12-22T02:42:12Z",
   "status": "ok",
   "sourceStatus": [
     {
       "id": "openai",
       "status": "ok",
-      "items": 272
+      "items": 274
     },
     {
       "id": "mcp",
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 9
+      "items": 7
     },
     {
       "id": "microsoft",
@@ -36,6 +36,51 @@
     }
   ],
   "items": [
+    {
+      "id": "f9b267da5fc64117",
+      "title": "Introducing OpenAI Voyager",
+      "date": "2026-12-21",
+      "discoveredAt": "2026-12-22T02:42:12.203170Z",
+      "category": "Research",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI…",
+      "whyItMatters": "Useful context when reviewing research directions; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/voyager",
+      "relatedTopicSlugs": [
+        "research"
+      ]
+    },
+    {
+      "id": "964f101f993df4a9",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-21",
+      "discoveredAt": "2026-12-22T02:42:12.203170Z",
+      "category": "Models",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/gpt-ada-physics",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "0c85e23d53b1fb4e",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "2026-12-21",
+      "discoveredAt": "2026-12-22T02:42:12.203170Z",
+      "category": "Safety",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through…",
+      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/news/",
+      "articleUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "relatedTopicSlugs": [
+        "safety"
+      ]
+    },
     {
       "id": "f442ee6ddccfceb1",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -2239,51 +2284,6 @@
       "articleUrl": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
       "relatedTopicSlugs": [
         "evaluation"
-      ]
-    },
-    {
-      "id": "1930037abea9e0e6",
-      "title": "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
-      "date": "2026-11-06",
-      "discoveredAt": "2026-11-07T00:57:27.037278Z",
-      "category": "Multimodal",
-      "summary": "When deploying diffusion models in design tools, image editors, and visual production workflows, developers must account for inference…",
-      "whyItMatters": "Useful context when reviewing multimodal workflows; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus",
-      "relatedTopicSlugs": [
-        "multimodal"
-      ]
-    },
-    {
-      "id": "e7b2301fcc6f5c04",
-      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "date": "2026-11-05",
-      "discoveredAt": "2026-11-06T01:35:44.994375Z",
-      "category": "Safety",
-      "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized…",
-      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/introducing-gpt-6-cyber",
-      "relatedTopicSlugs": [
-        "safety"
-      ]
-    },
-    {
-      "id": "cd3c3260bb0b08d5",
-      "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-      "date": "2026-11-05",
-      "discoveredAt": "2026-11-06T01:35:44.994375Z",
-      "category": "Models",
-      "summary": "An official source announcement. Read the original for details.",
-      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog",
-      "articleUrl": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-      "relatedTopicSlugs": [
-        "foundations"
       ]
     }
   ]
