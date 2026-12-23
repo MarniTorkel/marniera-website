@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T02:42:12Z",
-  "lastAttempt": "2026-12-22T02:42:12Z",
+  "lastUpdated": "2026-12-23T01:26:46Z",
+  "lastAttempt": "2026-12-23T01:26:46Z",
   "status": "ok",
   "sourceStatus": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "google",
       "status": "ok",
-      "items": 7
+      "items": 8
     },
     {
       "id": "microsoft",
@@ -36,6 +36,36 @@
     }
   ],
   "items": [
+    {
+      "id": "f9097a0e1e10b460",
+      "title": "Bringing real-time security oversight to AI agents",
+      "date": "2026-12-22",
+      "discoveredAt": "2026-12-23T01:26:46.592934Z",
+      "category": "Safety",
+      "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the…",
+      "whyItMatters": "Useful context when reviewing system safeguards; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+      "relatedTopicSlugs": [
+        "safety"
+      ]
+    },
+    {
+      "id": "b88f3f7f73dd45c0",
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "date": "2026-12-22",
+      "discoveredAt": "2026-12-23T01:26:46.592934Z",
+      "category": "Models",
+      "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle…",
+      "whyItMatters": "Useful context when reviewing model choices; check the original announcement for scope and limitations.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/",
+      "articleUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq",
+      "relatedTopicSlugs": [
+        "foundations"
+      ]
+    },
     {
       "id": "f9b267da5fc64117",
       "title": "Introducing OpenAI Voyager",
@@ -2254,36 +2284,6 @@
       "articleUrl": "https://openai.com/index/coderabbit-codex-daybreak",
       "relatedTopicSlugs": [
         "agents"
-      ]
-    },
-    {
-      "id": "a9c41c4e7990e1af",
-      "title": "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
-      "date": "2026-11-06",
-      "discoveredAt": "2026-11-07T00:57:27.037278Z",
-      "category": "AI Strategy",
-      "summary": "During reinforcement learning (RL) post-training, training trajectories are generated on the fly by running inference with the current…",
-      "whyItMatters": "Useful context when reviewing AI adoption and governance; check the original announcement for scope and limitations.",
-      "sourceName": "NVIDIA Developer",
-      "sourceUrl": "https://developer.nvidia.com/blog/",
-      "articleUrl": "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective",
-      "relatedTopicSlugs": [
-        "production"
-      ]
-    },
-    {
-      "id": "66d3c98a2066c115",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "date": "2026-11-06",
-      "discoveredAt": "2026-11-07T00:57:27.037278Z",
-      "category": "Evaluation",
-      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday…",
-      "whyItMatters": "Useful context when reviewing evaluation methods; check the original announcement for scope and limitations.",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://openai.com/news/",
-      "articleUrl": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "relatedTopicSlugs": [
-        "evaluation"
       ]
     }
   ]
